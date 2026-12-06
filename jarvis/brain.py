@@ -26,6 +26,6 @@ def think(command: str) -> tuple[str, bool]:
         return "My name is Jarvis. I am your personal AI agent.", False
 
     if "hello" in text or "hi" in text:
-        return f"Hello {USER_NAME}, I am on. How can I help you?", False
+        return f"Hello {USER_NAME}, Jarvis is here and ready to help.", False
 
     return "I heard you, but I don't know that command yet. We will teach me step by step.", False

@@ -27,7 +27,7 @@ def main() -> None:
     while True:
         command = listen()
         if WAKE_WORD in command.lower():
-            speak("Yes, I am on. How can I help you?")
+            speak("Hello Aditya, Jarvis is here and ready to help.")
             break
         if command.lower() in ("exit", "quit"):
             return
