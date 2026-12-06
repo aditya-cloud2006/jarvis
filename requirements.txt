@@ -1,0 +1,6 @@
+# Core agent runs with no extra packages (text mode).
+# Optional, for voice and full system analysis:
+pyttsx3
+SpeechRecognition
+pyaudio
+psutil
